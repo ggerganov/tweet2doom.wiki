@@ -1,0 +1,32 @@
+These are some of the news articles that I've found about [@tweet2doom](https://twitter.com/tweet2doom) in no particular order:
+
+* https://techunwrapped.com/they-create-a-version-of-doom-on-twitter/
+* https://www.youtube.com/watch?v=fKSB_WD-e3M&t=1789s
+* https://hackaday.com/2021/10/13/doom-played-by-tweet/
+* https://www.pcgamesn.com/doom/twitter-bot
+* https://www.pcgamer.com/forget-the-potatoes-and-pregnancy-test-doom-runs-on-twitter-now/
+* https://cogconnected.com/2021/10/can-now-run-doom-twitter-account-real/
+* https://exputer.com/news/pc/doom-play-now-on-twitter/
+* https://www.geektime.co.il/new-tweet2doom-bot-lets-you-play-the-classic-doom-via-twitter/
+* https://www.thegamer.com/doom-now-runs-on-twitter/
+* https://gamerant.com/original-doom-played-twitter/
+* https://bloody-disgusting.com/video-games/3687447/doom-now-plays-on-twitter/
+* https://media.2x2tv.ru/twitter-bot-dlya-doom/?utm_source=twitter&utm_medium=social&utm_campaign=den-proshyol-ne-zrya--esli-kto-to-pridumal
+* https://www.lowyat.net/2021/255841/play-doom-on-twitter-via-a-bot/
+* https://www-tomshw-it.translate.goog/videogioco/doom-ormai-non-ha-piu-limiti-e-giocabile-anche-su-twitter/?_x_tr_sl=it&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=nui,sc
+* https://www.aroged.com/2021/10/16/now-you-can-play-doom-directly-on-twitter/
+* https://www.nme.com/news/gaming-news/you-can-now-play-doom-on-twitter-3071407
+* https://www.rockpapershotgun.com/tweet2doom-lets-you-play-doom-via-twitter
+* https://screenrant.com/doom-now-playable-twitter-thanks-tweet2doom-project/
+* https://kotaku.com/you-can-now-play-doom-via-twitter-1847881209
+* https://www.italy24news.com/News/226648.html
+* https://boingboing.net/2021/10/18/playing-doom-via-twitter.html
+* https://www.svg.com/152864/the-most-bizarre-gaming-records-you-wont-believe-exist/
+* https://www.gamepressure.com/newsroom/doom-on-twitter-heres-tweet2doom/za3b1d
+* https://www.ign.com/articles/doom-can-now-be-played-on-twitter
+* https://www.gamespot.com/articles/you-can-play-doom-on-twitter-now/1100-6497155/
+* https://fextralife.com/doom-nostalgia-is-a-tweet-away/
+* https://www.thedad.com/doom-twitter/?amp=1
+* https://www.cbr.com/doom-playable-on-twitter/
+* https://www.inputmag.com/gaming/this-twitter-bot-uses-your-replies-to-play-doom
+* https://www.solidsmack.com/fabrication/tweet2doom/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+solidsmack+%28SolidSmack.com%29
